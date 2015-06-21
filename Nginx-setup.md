@@ -34,6 +34,20 @@ server {
 }
 ```
 
+On my MCP 2.5Ghz i7 quad-core, benchmark from wrk (on the same host)
+```
+wrk -t4 -c400 -d5s http://localhost:3010/index.html
+Running 5s test @ http://localhost:3010/index.html
+  4 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     1.76ms  798.90us  24.22ms   88.53%
+    Req/Sec    13.72k     3.49k   23.52k    60.59%
+  277268 requests in 5.10s, 70.85MB read
+  Socket errors: connect 153, read 1395, write 0, timeout 0
+Requests/sec:  54339.58
+Transfer/sec:     13.89MB
+```
+
 https://rtcamp.com/tutorials/linux/logrotate/
 ```logrotate
 /usr/local/var/log/nginx/bin.*.log {
