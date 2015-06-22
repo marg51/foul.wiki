@@ -52,7 +52,8 @@ https://rtcamp.com/tutorials/linux/logrotate/
         postrotate
                 [ ! -f /usr/local/var/run/nginx.pid ] || kill -USR1 `cat /usr/local/var/run/nginx.pid`
         endscript
-}```
+}
+```
 
 https://gist.github.com/michiel/1064640
 ```nginx
